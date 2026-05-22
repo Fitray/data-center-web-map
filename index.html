@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+    <html lang="ru">
+        <head>
+            <meta charset="UTF-8">
+            <title>USA Data Centre Map</title>
+            <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+            <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css">
+            <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css">
+            <link rel="stylesheet" href="style.css">
+        </head>
+    <body>
+        <div id="map"></div>
+        <div id="infoPanel" class="info-panel hidden">
+            <div class="info-header">
+                <span id="infoTitle">Дата-центр</span>
+                <button id="closePanel">✕</button>
+            </div>
+            <div id="infoContent"></div>
+        </div>
+
+        <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+        <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+        <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

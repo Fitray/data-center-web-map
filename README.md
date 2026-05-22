@@ -1,0 +1,1 @@
+Чтобы запустить карту, нужно запустить index.html на LiveServer (можно через Visual Studio Code)
