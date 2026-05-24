@@ -1,1 +1,1 @@
-Чтобы запустить карту, нужно запустить index.html на LiveServer (можно через Visual Studio Code)
+Чтобы увидеть карту, можно запустить index.html на LiveServer (можно через Visual Studio Code), так как при обычном запуске HTML не смогут правильно запуститься JS-скрипты
